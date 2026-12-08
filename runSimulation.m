@@ -1,6 +1,7 @@
 
 % Load dataset
-data = load('D:\FSAEMain\LTS 25.0\Powertrain\Test Run 12 Clean.mat');
+% data = load('D:\FSAEMain\LTS 25.0\Powertrain\Test Run 12 Clean.mat');
+data = load(fullfile('Powertrain', 'Test Run 12 Clean.mat'));
 
 % Prepare inputs directly from telemetry structs
 Torque    = data.Motor_Torque__Updated_.Value;
